@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
 
+**أسئلة يجيبها:** أي مجال يهيمن على الإيداع؟ وهل المادة المفتوحة هي الغالب؟
+**Questions it answers:** Which field dominates deposits, and is open material really the majority?
+
 ### تطبيق تحليل ومحاكاة من بيانات مستودع زينودو البحثي (CERN) — ملف HTML واحد يعمل بدون إنترنت
 
 ---

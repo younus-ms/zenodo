@@ -1,0 +1,331 @@
+{
+ "checked_at": "2026-12-26T18:38:51Z",
+ "checks": [
+  {
+   "label": "Egypt records 2005",
+   "expected": "3",
+   "analysis": 1,
+   "found": true,
+   "note": "ALL|EGY|2005"
+  },
+  {
+   "label": "Egypt records 2013",
+   "expected": "78",
+   "analysis": 5,
+   "found": true,
+   "note": "ALL|EGY|2013 (analysis 5 table)"
+  },
+  {
+   "label": "Egypt records latest year",
+   "expected": "1,522",
+   "analysis": 1,
+   "found": true,
+   "note": "ALL|EGY|2026"
+  },
+  {
+   "label": "Egypt records in snapshot",
+   "expected": "7,790",
+   "analysis": 3,
+   "found": true,
+   "note": "sum of yearly counts"
+  },
+  {
+   "label": "Egypt CAGR 2013-latest",
+   "expected": "25.7%",
+   "analysis": 6,
+   "found": true,
+   "note": "compound annual rate (analysis 6 table)"
+  },
+  {
+   "label": "Doubling time",
+   "expected": "3.0",
+   "analysis": 6,
+   "found": true,
+   "note": "ln2 / ln(1+g)"
+  },
+  {
+   "label": "Egypt open records",
+   "expected": "1,443",
+   "analysis": 19,
+   "found": true,
+   "note": "OPEN|EGY|2026"
+  },
+  {
+   "label": "Egypt open share",
+   "expected": "94.8%",
+   "analysis": 19,
+   "found": true,
+   "note": "open / all"
+  },
+  {
+   "label": "Egypt closed records",
+   "expected": "79",
+   "analysis": 22,
+   "found": true,
+   "note": "all - open"
+  },
+  {
+   "label": "Egypt datasets",
+   "expected": "179",
+   "analysis": 10,
+   "found": true,
+   "note": "DATASET|EGY|2026"
+  },
+  {
+   "label": "Egypt software",
+   "expected": "247",
+   "analysis": 10,
+   "found": true,
+   "note": "SOFTWARE|EGY|2026"
+  },
+  {
+   "label": "Egypt publications",
+   "expected": "935",
+   "analysis": 10,
+   "found": true,
+   "note": "PUBLICATION|EGY|2026"
+  },
+  {
+   "label": "Egypt other types",
+   "expected": "161",
+   "analysis": 10,
+   "found": true,
+   "note": "all - d - s - p"
+  },
+  {
+   "label": "Publication share",
+   "expected": "61.4%",
+   "analysis": 11,
+   "found": true,
+   "note": "p / all"
+  },
+  {
+   "label": "Open share 2013",
+   "expected": "92.3%",
+   "analysis": 20,
+   "found": true,
+   "note": "OPEN|EGY|2013"
+  },
+  {
+   "label": "Open share change (pp)",
+   "expected": "+2.5 pp",
+   "analysis": 20,
+   "found": true,
+   "note": "points"
+  },
+  {
+   "label": "Egypt rank among eight",
+   "expected": "ranks 5 of 8",
+   "analysis": 4,
+   "found": true,
+   "note": "rank by latest count"
+  },
+  {
+   "label": "Egypt share of the eight, last three years",
+   "expected": "8.2%",
+   "analysis": 49,
+   "found": true,
+   "note": "egy / sum over last three years"
+  },
+  {
+   "label": "Egypt share of all Zenodo",
+   "expected": "0.074%",
+   "analysis": 7,
+   "found": true,
+   "note": "GLOBAL|.|2026"
+  },
+  {
+   "label": "Top Egyptian institution count",
+   "expected": "2,453",
+   "analysis": 28,
+   "found": true,
+   "note": "Cairo University"
+  },
+  {
+   "label": "Top institution share",
+   "expected": "31.5%",
+   "analysis": 28,
+   "found": true,
+   "note": "share of Egypt all-years total"
+  },
+  {
+   "label": "Sample median downloads",
+   "expected": "1,242.0",
+   "analysis": 35,
+   "found": true,
+   "note": "median of 100"
+  },
+  {
+   "label": "Sample total downloads",
+   "expected": "187,557",
+   "analysis": 35,
+   "found": true,
+   "note": "sum of 100"
+  },
+  {
+   "label": "Sample top downloads",
+   "expected": "32,195",
+   "analysis": 35,
+   "found": true,
+   "note": "max"
+  },
+  {
+   "label": "Top ten share of sample",
+   "expected": "39.3%",
+   "analysis": 37,
+   "found": true,
+   "note": "top10 / total"
+  },
+  {
+   "label": "Most common licence in sample",
+   "expected": "87",
+   "analysis": 40,
+   "found": true,
+   "note": "cc-by-4.0"
+  },
+  {
+   "label": "Sample total file size",
+   "expected": "74,642,484,862",
+   "analysis": 41,
+   "found": true,
+   "note": "sum of file sizes"
+  },
+  {
+   "label": "Median reusable share",
+   "expected": "24.9%",
+   "analysis": 17,
+   "found": true,
+   "note": "median of eight"
+  },
+  {
+   "label": "Egypt records last three years",
+   "expected": "2,926",
+   "analysis": 49,
+   "found": true,
+   "note": "sum of three years"
+  },
+  {
+   "label": "Zero cells in the snapshot",
+   "expected": "97",
+   "analysis": 52,
+   "found": true,
+   "note": "count of zeros"
+  },
+  {
+   "label": "Era 1 rate 2013-2020",
+   "expected": "38.7%",
+   "analysis": 55,
+   "found": true,
+   "note": "cagr 2013->2020"
+  },
+  {
+   "label": "Era 2 rate 2020-latest",
+   "expected": "12.0%",
+   "analysis": 55,
+   "found": true,
+   "note": "cagr 2020->latest"
+  },
+  {
+   "label": "Biggest yearly rise %",
+   "expected": "900.0%",
+   "analysis": 56,
+   "found": true,
+   "note": "max yoy %"
+  },
+  {
+   "label": "Biggest yearly fall %",
+   "expected": "-62.5%",
+   "analysis": 56,
+   "found": true,
+   "note": "min yoy %"
+  },
+  {
+   "label": "Publications share of the latest rise",
+   "expected": "60.3%",
+   "analysis": 61,
+   "found": true,
+   "note": "(pub26-pub25)/(all26-all25)"
+  },
+  {
+   "label": "Herfindahl of the eight 2026",
+   "expected": "1,694",
+   "analysis": 63,
+   "found": true,
+   "note": "sum of squared shares"
+  },
+  {
+   "label": "Effective number of countries",
+   "expected": "5.90",
+   "analysis": 63,
+   "found": true,
+   "note": "10000/HHI"
+  },
+  {
+   "label": "Top two share of the eight",
+   "expected": "45.9%",
+   "analysis": 64,
+   "found": true,
+   "note": "top2/total"
+  },
+  {
+   "label": "Gini of sample downloads",
+   "expected": "0.450",
+   "analysis": 71,
+   "found": true,
+   "note": "Gini over 100"
+  },
+  {
+   "label": "Records holding half the downloads",
+   "expected": "20%",
+   "analysis": 72,
+   "found": true,
+   "note": "k of 100"
+  },
+  {
+   "label": "Files per record (mean)",
+   "expected": "6.60",
+   "analysis": 79,
+   "found": true,
+   "note": "mean nf"
+  },
+  {
+   "label": "Creative Commons share of sample",
+   "expected": "98.0%",
+   "analysis": 82,
+   "found": true,
+   "note": "cc/licences"
+  },
+  {
+   "label": "Egypt total-minus-years gap",
+   "expected": "+60",
+   "analysis": 87,
+   "found": true,
+   "note": "TOTAL - sum of years"
+  },
+  {
+   "label": "Days covered by the last year",
+   "expected": "360",
+   "analysis": 92,
+   "found": true,
+   "note": "Jan 1 to harvest date"
+  },
+  {
+   "label": "Correlation size vs median downloads",
+   "expected": "0.86",
+   "analysis": 99,
+   "found": true,
+   "note": "Pearson over eight"
+  },
+  {
+   "label": "Egypt 2016 to latest multiple",
+   "expected": "9.34×",
+   "analysis": 104,
+   "found": true,
+   "note": "all26/all16"
+  }
+ ],
+ "passed": 46,
+ "total": 46,
+ "app": "Zenodo-OpenData.html",
+ "raw_entries": 748
+}
